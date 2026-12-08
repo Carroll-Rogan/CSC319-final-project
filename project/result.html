@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Sheet</title>
+    <link rel="stylesheet" href="css/sheet.css">
+    <script src="js/script3.js" defer></script>
+</head>
+<body>
+    <main>
+        <div class="outer-container">
+            <div class="logo-container">
+                <img src="images/logo.jpg" alt="Logo picture"
+                            class="logo-img">
+            </div>
+
+            <div class="stat-container" style="gap: 10px;">
+                <p>Stats</p>
+
+                <div class="stat-display">
+                    <p style="margin: 0;">Str</p>
+                    <p class="stat-val" style="margin: 0;"></p>
+                    <p class="stat-mod" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="stat-display">
+                    <p style="margin: 0;">Dex</p>
+                    <p class="stat-val" style="margin: 0;"></p>
+                    <p class="stat-mod" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="stat-display">
+                    <p style="margin: 0;">Con</p>
+                    <p class="stat-val" style="margin: 0;"></p>
+                    <p class="stat-mod" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="stat-display">
+                    <p style="margin: 0;">Int</p>
+                    <p class="stat-val" style="margin: 0;"></p>
+                    <p class="stat-mod" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="stat-display">
+                    <p style="margin: 0;">Wis</p>
+                    <p class="stat-val" style="margin: 0;"></p>
+                    <p class="stat-mod" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="stat-display">
+                    <p style="margin: 0;">Cha</p>
+                    <p class="stat-val" style="margin: 0;"></p>
+                    <p class="stat-mod" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+            </div>
+
+            <div class="save-container">
+                <p>Saving Throws</p>
+
+                <div class="save-display">
+                    <p style="margin: 0;">Str</p>
+                    <p class="save-mod" id="str-save" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="save-display">
+                    <p style="margin: 0;">Dex</p>
+                    <p class="save-mod" id="dex-save"
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="save-display">
+                    <p style="margin: 0;">Con</p>
+                    <p class="save-mod" id="con-save"
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="save-display">
+                    <p style="margin: 0;">Int</p>
+                    <p class="save-mod" id="int-save"
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="save-display">
+                    <p style="margin: 0;">Wis</p>
+                    <p class="save-mod" id="wis-save"
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+
+                <div class="save-display">
+                    <p style="margin: 0;">Cha</p>
+                    <p class="save-mod" id="cha-save" 
+                        style="margin: 0;">(<span class="valueFill"></span>)</p>
+                </div>
+            </div>
+
+            <div class="skills-container">
+                <p>Skills</p>
+                <ul style="list-style-type: none; padding-left: 0;" id="skills-list">
+                    <li class="dex" id="acrobatics">Acrobatics (<span id="acrobatics-entry"></span>)</li>
+                    <li class="wis" id="animal-handling">Animal Handling (<span id="animal-handling-entry"></span>)</li>
+                    <li class="int" id="arcana">Arcana (<span id="arcana-entry"></span>)</li>
+                    <li class="str" id="athletics">Athletics (<span id="athletics-entry"></span>)</li>
+                    <li class="cha" id="deception">Deception (<span id="deception-entry"></span>)</li>
+                    <li class="int" id="history">History (<span id="history-entry"></span>)</li>
+                    <li class="wis" id="insight">Insight (<span id="insight-entry"></span>)</li>
+                    <li class="cha" id="intimidation">Intimidation (<span id="intimidation-entry"></span>)</li>
+                    <li class="int" id="investigation">Investigation (<span id="investigation-entry"></span>)</li>
+                    <li class="wis" id="medicine">Medicine (<span id="medicine-entry"></span>)</li>
+                    <li class="int" id="nature">Nature (<span id="nature-entry"></span>)</li>
+                    <li class="wis" id="perception">Perception (<span id="perception-entry"></span>)</li>
+                    <li class="cha" id="performance">Performance (<span id="performance-entry"></span>)</li>
+                    <li class="cha" id="persuasion">Persuasion (<span id="persuasion-entry"></span>)</li>
+                    <li class="int" id="religion">Religion (<span id="religion-entry"></span>)</li>
+                    <li class="dex" id="sleight-of-hand">Sleight of Hand (<span id="sleight-of-hand-entry"></span>)</li>
+                    <li class="dex" id="stealth">Stealth (<span id="stealth-entry"></span>)</li>
+                    <li class="wis" id="survival">Survival (<span id="survival-entry"></span>)</li>
+                </ul>
+            </div>
+
+            <div class="vitality-container">
+                <div style="display: flex; flex-direction: column;">
+                    <p>Max HP - <span id="hp-count"></span></p>
+                    <p>Armor Proficiencies: <span id="armor-prof"></span></p>
+                    <p>Weapon Proficiencies: <span id="weapon-prof"></span></p>
+                </div>
+            </div>
+
+            <div class="class-container">
+                <h1 id="classHeader">class + level</h1>
+            </div>
+
+            <div class="race-container">
+                <h2 id="race-display">race</h2>
+                <p>Languages - <span id="language-display"></span></p>
+            </div>
+
+            <div class="notes-container">
+                <p>Notes</p>
+                <textarea name="characterNotes" id="characterNotes"
+                        rows="10"></textarea>
+            </div>
+
+            <div class="prof-container">
+                <p>Proficiency Bonus</p>
+                <p id="prof-entry"></p>
+            </div>
+
+            <div class="ac-container">
+                <p>AC</p>
+                <p id="ac-entry"></p>
+            </div>
+
+            <div class="initiative-container">
+                <p>Initiative</p>
+                <p id="initiative-entry"></p>
+            </div>
+        </div>
+
+        <div>
+            <h2>Class Features</h2>
+            <div class="features" id="class-features">
+
+            </div>
+        </div>
+
+        <div>
+            <h2>Subclass Features</h2>
+            <div class="features" id="subclass-features">
+
+            </div>
+        </div>
+
+        <div>
+            <h2>Additional Features</h2>
+            <div class="features" id="extra-features">
+
+            </div>
+        </div>
+
+        <div>
+            <h2>Spells</h2>
+            <div class="features" id="spells">
+
+            </div>
+        </div>
+    </main>
+</body>
+</html>

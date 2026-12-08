@@ -1,0 +1,143 @@
+[
+    {
+        "option_id":"breath-of-winter", "min-lvl":17,
+        "option_desc":["You can spend 6 ki points to cast Cone of Cold."]
+    },
+
+    {
+        "option_id":"clench-of-the-north-wind", "min-lvl":6,
+        "option_desc":["You can spend 3 ki points to cast Hold Person."]
+    },
+
+    {
+        "option_id":"elemental-attunement", "min-lvl":1,
+        "option_desc":["You can use your action to briefly control elemental",
+                        " forces within 30 feet of you, causing one of the",
+                        " following effects of your choice:\n", 
+                        
+                        ">Create a harmless, instantaneous sensory effect related",
+                        " to air, earth, fire, or water such as a shower of sparks,",
+                        " a puff of wind, a spray of light mist, or a gentle",
+                        " rumbling of stone.\n", 
+                        
+                        ">Instantaneously light or snuff out a candle, a torch, or",
+                        " a small campfire.\n", 
+                        
+                        ">Chill or warm up to 1 pound of nonliving material for up",
+                        " to 1 hour.\n", 
+                        
+                        ">Cause earth, fire, water, or mist that can fit within a",
+                        " 1-foot cube to shape itself into a crude form you",
+                        " designate for 1 minute."]
+    },
+
+    {
+        "option_id":"eternal-mountain-defense", "min-lvl":17,
+        "option_desc":["You can spend 5 ki points to cast Stoneskin, targeting",
+                        " yourself."]
+    },
+
+    {
+        "option_id":"fangs-of-the-fire-snake", "min-lvl":1,
+        "option_desc":["When you use the Attack action on your turn, you can",
+                        " spend 1 ki point to cause tendrils of flame to stretch",
+                        " out from your fists and feet. Your reach with your",
+                        " unarmed strikes increases by 10 feet for that action, as",
+                        " well as the rest of the turn. A hit with such an attack",
+                        " deals fire damage instead of bludgeoning damage, and if",
+                        " you spend 1 ki point when the attack hits, it also deals",
+                        " an extra 1d10 fire damage."]
+    },
+
+    {
+        "option_id":"fist-of-four-thunders", "min-lvl":1,
+        "option_desc":["You can spend 2 ki points to cast Thunderwave."]
+    },
+
+    {
+        "option_id":"fist-of-unbroken-air", "min-lvl":1,
+        "option_desc":["You can create a blast of compressed air that strikes",
+                        " like a mighty fist. As an action, you can spend 2 ki",
+                        " points and choose a creature within 30 feet of you. That",
+                        " creature must make a Strength saving throw. On a failed",
+                        " save, the creature takes 3d10 bludgeoning damage, plus an",
+                        " extra 1d10 bludgeoning damage for each additional ki",
+                        " point you spend, and you can push the creature up to 20",
+                        " feet away from you and knock it prone. On a successful",
+                        " save, the creature takes half as much damage, and you",
+                        " don't push it or knock it prone."]
+    },
+
+    {
+        "option_id":"flames-of-the-phoenix", "min-lvl":11,
+        "option_desc":["You can spend 4 ki points to cast Fireball."]
+    },
+
+    {
+        "option_id":"gong-of-the-summit", "min-lvl":6,
+        "option_desc":["You can spend 3 ki points to cast Shatter."]
+    },
+
+    {
+        "option_id":"mist-stance", "min-lvl":11,
+        "option_desc":["You can spend 4 ki points to cast Gaseous Form,",
+                        " targeting yourself."]
+    },
+
+    {
+        "option_id":"ride-the-wind", "min-lvl":11,
+        "option_desc":["You can spend 4 ki points to cast Fly, targeting",
+                        " yourself."]
+    },
+
+    {
+        "option_id":"river-of-hungry-flame", "min-lvl":17,
+        "option_desc":["You can spend 5 ki points to cast Wall of Fire."]
+    },
+
+    {
+        "option_id":"rush-of-gale-spirits", "min-lvl":1,
+        "option_desc":["You can spend 2 ki points to cast Gust of Wind."]
+    },
+
+    {
+        "option_id":"shape-the-flowing-river", "min-lvl":1,
+        "option_desc":["As an action, you can spend 1 ki point to choose an",
+                        " area of ice or water no larger than 30 feet on a side",
+                        " within 120 feet of you. You can change water to ice",
+                        " within the area and vice versa, and you can reshape ice",
+                        " in the area in any manner you choose. You can raise or",
+                        " lower the ice's elevation, create or fill in a trench,",
+                        " erect or flatten a wall, or form a pillar. The extent of",
+                        " any such changes can't exceed half the area's largest",
+                        " dimension. For example, if you affect a 30-foot square,",
+                        " you can create a pillar up to 15 feet high, raise or",
+                        " lower the square's elevation by up to 15 feet, dig a",
+                        " trench up to 15 feet deep, and so on. You can't shape the",
+                        " ice to trap or injure a creature in the area."]
+    },
+
+    {
+        "option_id":"sweeping-cinder-strike", "min-lvl":1,
+        "option_desc":["You can spend 2 ki points to cast Burning Hands."]
+    },
+
+    {
+        "option_id":"water-whip", "min-lvl":1,
+        "option_desc":["You can spend 2 ki points as an action to create a whip",
+                        " of water that shoves and pulls a creature to unbalance it.",
+                        " A creature that you can see that is within 30 feet of you",
+                        " must make a Dexterity saving throw. On a failed save, the",
+                        " creature takes 3d10 bludgeoning damage, plus an extra",
+                        " 1d10 bludgeoning damage for each additional ki point you",
+                        " spend, and you can either knock it prone or pull it up to",
+                        " 25 feet closer to you. On a successful save, the creature",
+                        " takes half as much damage, and you don't pull it or knock",
+                        " it prone."]
+    },
+
+    {
+        "option_id":"wave-of-rolling-earth", "min-lvl":17,
+        "option_desc":["You can spend 6 ki points to cast Wall of Stone."]
+    }
+]

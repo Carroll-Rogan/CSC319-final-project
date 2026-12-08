@@ -1,0 +1,52 @@
+[
+    {
+        "race_id":"aasimar", "speed":30, "ability_increase":[],
+        "increase_value":[], "language":["common"]
+    },
+
+    {
+        "race_id":"dragonborn", "speed":30, "ability_increase":["str", "cha"],
+        "increase_value":[2, 1], "language":["common", "draconic"]
+    },
+
+    {
+        "race_id":"dwarf", "speed":25, "ability_increase":["con"],
+        "increase_value":[2], "language":["common", "dwarvish"]
+    },
+
+    {
+        "race_id":"elf", "speed":30, "ability_increase":["dex"],
+        "increase_value":[2], "language":["common", "elvish"]
+    },
+
+    {
+        "race_id":"gnome", "speed":25, "ability_increase":["int"],
+        "increase_value":[2], "language":["common", "gnomish"]
+    },
+
+    {
+        "race_id":"half-elf", "speed":30, "ability_increase":["cha"],
+        "increase_value":[2], "language":["common", "elvish"]
+    },
+
+    {
+        "race_id":"half-orc", "speed":30, "ability_increase":["str", "con"],
+        "increase_value":[2, 1], "language":["common", "orc"]
+    },
+
+    {
+        "race_id":"halfling", "speed":25, "ability_increase":["dex"],
+        "increase_value":[2], "language":["common", "halfling"]
+    },
+
+    {
+        "race_id":"human", "speed":30, 
+        "ability_increase":["str", "dex", "con", "int", "cha", "wis"],
+        "increase_value":[1, 1, 1, 1, 1, 1], "language":["common"]
+    },
+
+    {
+        "race_id":"tiefling", "speed":30, "ability_increase":["cha"],
+        "increase_value":[2], "language":["common", "infernal"]
+    }
+]

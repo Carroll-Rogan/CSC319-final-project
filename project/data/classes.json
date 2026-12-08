@@ -1,0 +1,2002 @@
+[
+    {
+        "class_id":"artificer", "weapon_prof":["simple"], "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":["light", "medium", "shield"],
+        "save_prof":["con", "int"], 
+        "skills_prof":["arcana", "history", "investigation", "medicine", "nature",
+                        "perception", "sleight-of-hand"],
+
+        "features":[{
+                        "feature_name":"magical-tinkering", "required_lvl":1,
+                        "feature_desc":[
+                                        "At 1st level, you've learned how to",
+                                        " invest a spark of magic into mundane",
+                                        " objects. To use this ability, you must",
+                                        " have thieves' tools or artisan's tools",
+                                        " in hand. You then touch a Tiny nonmagical",
+                                        " object as an action and give it one of",
+                                        " the following magical properties of your",
+                                        " choice:\n",
+
+                                        ">The object sheds bright light in a 5-foot",
+                                        " radius and dim light for an additional 5",
+                                        " feet.\n",
+
+                                        ">Whenever tapped by a creature, the object",
+                                        " emits a recorded message that can be",
+                                        " heard up to 10 feet away. You utter the",
+                                        " message when you bestow this property on",
+                                        " the object, and the recording can be no",
+                                        " more than 6 seconds long.\n",
+
+                                        ">The object continuously emits your choice",
+                                        " of an odor or a nonverbal sound",
+                                        " (wind, waves, chirping, or the like). The",
+                                        " chosen phenomenon is perceivable up to 10",
+                                        " feet away.\n",
+
+                                        ">A static visual effect appears on one of",
+                                        " the object's surfaces. This effect can be",
+                                        " a picture, up to 25 words of text, lines",
+                                        " and shapes, or a mixture of these",
+                                        " elements, as you like.\n",
+
+                                        "The chosen property lasts indefinitely. As",
+                                        " an action, you can touch the object and",
+                                        " end the property early.\n",
+
+                                        ">You can bestow magic on multiple objects,",
+                                        " touching one object each time you use",
+                                        " this feature, though a single object can",
+                                        " only bear one property at a time. The",
+                                        " maximum number of objects you can affect",
+                                        " with this feature at one time is equal to",
+                                        " your Intelligence modifier",
+                                        " (minimum of one object). If you try to",
+                                        " exceed your maximum, the oldest property",
+                                        " immediately ends, and then the new",
+                                        " property applies."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"infuse-item", "required_lvl":2,
+                        "type":"infusions",
+                        "feature_desc":"You get your infusions here"
+                    },
+
+                    {
+                        "feature_name":"subclass", "required_lvl":3,
+                        "type":"subclass",
+                        "feature_desc":["subclass"]
+                    },
+
+                    {
+                        "feature_name":"right-tool-for-the-job", "required_lvl":3,
+                        "feature_desc":[
+                                        "At 3rd level, you've learned how to",
+                                        " produce exactly the tool you need:",
+                                        " with thieves' tools or artisan's tools",
+                                        " in hand, you can magically create one",
+                                        " set of artisan's tools in an unoccupied",
+                                        " space within 5 feet of you. This creation",
+                                        " requires 1 hour of uninterrupted work,",
+                                        " which can coincide with a short or long",
+                                        " rest. Though the product of magic, the",
+                                        " tools are nonmagical, and they vanish",
+                                        " when you use this feature again."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"tool-expertise", "required_lvl":6,
+                        "feature_desc":[
+                                        "At 6th level, your proficiency bonus is",
+                                        " now doubled for any ability check you",
+                                        " make that uses your proficiency with a",
+                                        " tool."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"flash-of-genius", "required_lvl":7,
+                        "feature_desc":[
+                                        "At 7th level, you've gained the ability to",
+                                        " come up with solutions under pressure.",
+                                        " When you or another creature you can see",
+                                        " within 30 feet of you makes an ability",
+                                        " check or a saving throw, you can use your",
+                                        " reaction to add your Intelligence",
+                                        " modifier to the roll.\n",
+
+                                        "You can use this feature a number of times",
+                                        " equal to your Intelligence modifier",
+                                        " (minimum of once). You regain all",
+                                        " expended uses when you finish a long rest."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"magic-item-adept", "required_lvl":10,
+                        "feature_desc":[
+                                        "When you reach 10th level, you achieve a",
+                                        " profound understanding of how to use and",
+                                        " make magic items:\n",
+
+                                        ">You can attune to up to four magic items",
+                                        " at once.\n",
+
+                                        ">If you craft a magic item with a rarity",
+                                        " of common or uncommon, it takes you a",
+                                        " quarter of the normal time, and it costs",
+                                        " you half as much of the usual gold."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"spell-storing-item", "required_lvl":11,
+                        "feature_desc":[
+                                        "At 11th level, you can now store a spell",
+                                        " in an object. Whenever you finish a long",
+                                        " rest, you can touch one simple or martial",
+                                        " weapon or one item that you can use as a",
+                                        " spellcasting focus, and you store a spell",
+                                        " in it, choosing a 1st- or 2nd-level spell",
+                                        " from the artificer spell list that",
+                                        " requires 1 action to cast",
+                                        " (you needn't have it prepared).\n",
+
+                                        "While holding the object, a creature can",
+                                        " take an action to produce the spell's",
+                                        " effect from it, using your spellcasting",
+                                        " ability modifier. If the spell requires",
+                                        " concentration, the creature must",
+                                        " concentrate. The spell stays in the",
+                                        " object until it's been used a number of",
+                                        " times equal to twice your Intelligence",
+                                        " modifier (minimum of twice) or until you",
+                                        " use this feature again to store a spell",
+                                        " in an object."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"magic-item-savant", "required_lvl":14,
+                        "feature_desc":[
+                                        "At 14th level, your skill with magic items",
+                                        " deepens more:\n",
+
+                                        ">You can attune to up to five magic items",
+                                        " at once.\n",
+
+                                        ">You ignore all class, race, spell and",
+                                        " level requirements on attuning to or",
+                                        " using a magic item."
+                                        ] 
+                    },
+
+                    {
+                        "feature_name":"magic-item-master", "required_lvl":18,
+                        "feature_desc":[
+                                        "Starting at 18th level, you can attune up",
+                                        " to six magic items at once."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"soul-of-artifice", "required_lvl":20,
+                        "feature_desc":[
+                                        "At 20th level, you develop a mystical",
+                                        " connection to your magic items, which you",
+                                        " can draw on for protection:\n",
+
+                                        ">You gain a +1 bonus to all saving throws",
+                                        " per magic item you are currently attuned",
+                                        " to.\n",
+
+                                        ">If you're reduced to 0 hit points but not",
+                                        " killed out-right, you can use your",
+                                        " reaction to end one of your artificer",
+                                        " infusions, causing you to drop to 1 hit",
+                                        " point instead of 0."
+                                        ]
+                    }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4],
+            "spells_known":[3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13],
+            "spell_slots":[[2], [2], [3], [3], [4, 2], [4, 2], [4, 3], [4, 3], [4, 3, 2], [4, 3, 2], [4, 3, 3], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2]]
+        }
+    },
+
+    {
+        "class_id":"barbarian", "weapon_prof":["simple", "martial"], "hit_die":12,
+        "hit_increment":7,
+        "armor_prof":["light", "medium", "shield"],
+        "save_prof":["str", "con"], 
+        "skills_prof":["animal-handling", "athletics", "intimidation", "nature", 
+                        "perception", "survival"],
+        
+        "features":[
+            {
+                "feature_name":"rage", "required_lvl":1,
+                "feature_desc":[
+                                "In battle, you fight with primal ferocity. On your",
+                                " turn, you can enter a rage as a bonus action.\n",
+
+                                "While raging, you gain the following benefits if",
+                                " you aren't wearing heavy armor:\n",
+
+                                ">You have advantage on Strength checks and",
+                                " Strength saving throws.\n",
+
+                                ">When you make a melee weapon attack using",
+                                " Strength, you gain a bonus to the damage roll",
+                                " that increases as you gain levels as a barbarian,",
+                                " as shown in the Rage Damage column of the",
+                                " Barbarian table.\n",
+
+                                ">You have resistance to bludgeoning, piercing, and",
+                                " slashing damage.\n",
+
+                                "If you are able to cast spells, you can't cast",
+                                " them or concentrate on them while raging.\n",
+
+                                "Your rage lasts for 1 minute. It ends early if you",
+                                " are knocked unconscious or if your turn ends and",
+                                " you haven't attacked a hostile creature since",
+                                " your last turn or taken damage since then. You",
+                                " can also end your rage on your turn as a bonus",
+                                " action.\n",
+
+                                "Once you have raged the number of times shown for",
+                                " your barbarian level in the Rages column of the",
+                                " Barbarian table, you must finish a long rest",
+                                " before you can rage again."
+                                ]
+            },
+
+            {
+                "feature_name":"unarmored-defense", "required_lvl":1,
+                "feature_desc":[
+                                "While you are not wearing any armor, your armor",
+                                " class equals 10 + your Dexterity modifier +",
+                                " your Constitution modifier. You can use a shield",
+                                " and still gain this benefit."
+                                ]
+            },
+
+            {
+                "feature_name":"danger-sense", "required_lvl":2,
+                "feature_desc":[
+                                "At 2nd level, you gain an uncanny sense of when",
+                                " things nearby aren't as they should be, giving",
+                                " you an edge when you dodge away from danger. You",
+                                " have advantage on Dexterity saving throws against",
+                                " effects that you can see, such as traps and",
+                                " spells. To gain this benefit, you can't be",
+                                " blinded, deafened, or incapacitated."
+                                ]
+            },
+
+            {
+                "feature_name":"reckless-attack", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, you can throw aside all",
+                                " concern for defense to attack with fierce",
+                                " desperation. When you make your first attack on",
+                                " your turn, you can decide to attack recklessly.",
+                                " Doing so gives you advantage on melee weapon",
+                                " attack rolls using Strength during this turn, but",
+                                " attack rolls against you have advantage until",
+                                " your next turn."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":3,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"extra-attack", "required_lvl":5,
+                "feature_desc":[
+                                "Beginning at 5th level, you can attack twice,",
+                                " instead of once, whenever you take the Attack",
+                                " action on your turn."
+                                ]
+            },
+
+            {
+                "feature_name":"fast-movement", "required_lvl":5,
+                "feature_desc":[
+                                "Starting at 5th level, your speed increases by 10",
+                                " feet while you aren't wearing heavy armor."
+                                ]
+            },
+
+            {
+                "feature_name":"feral-instinct", "required_lvl":7,
+                "feature_desc":[
+                                "By 7th level, your instincts are so honed that you",
+                                " have advantage on initiative rolls.\n",
+
+                                "Additionally, if you are surprised at the",
+                                " beginning of combat and aren't incapacitated, you",
+                                " can act normally on your first turn, but only if",
+                                " you enter your rage before doing anything else on",
+                                " that turn."
+                                ]
+            },
+
+            {
+                "feature_name":"brutal-critical", "required_lvl":9,
+                "feature_desc":[
+                                "Beginning at 9th level, you can roll one",
+                                " additional weapon damage die when determining the",
+                                " extra damage for a critical hit with a melee",
+                                " attack.\n",
+
+                                "This increases to two additional dice at 13th",
+                                " level and three additional dice at 17th level."
+                                ]
+            },
+
+            {
+                "feature_name":"relentless-rage", "required_lvl":11,
+                "feature_desc":[
+                                "Starting at 11th level, your rage can keep you",
+                                " fighting despite grievous wounds. If you drop to",
+                                " 0 hit points while you're raging and don't die",
+                                " outright, you can make a DC 10 Constitution",
+                                " saving throw. If you succeed, you drop to 1 hit",
+                                " point instead.\n",
+
+                                "Each time you use this feature after the first,",
+                                " the DC increases by 5. When you finish a short or",
+                                " long rest, the DC resets to 10."
+                                ]
+            },
+
+            {
+                "feature_name":"persistent-rage", "required_lvl":15,
+                "feature_desc":[
+                                "Beginning at 15th level, your rage is so fierce",
+                                " that it ends early only if you fall unconscious",
+                                " or if you choose to end it."
+                                ]
+            },
+
+            {
+                "feature_name":"indomitable-might", "required_lvl":18,
+                "feature_desc":[
+                                "Beginning at 18th level, if your total for a",
+                                " Strength check is less than your Strength score,",
+                                " you can use that score in place of the total."
+                                ]
+            },
+
+            {
+                "feature_name":"primal-champion", "required_lvl":20,
+                "feature_desc":[
+                                "At 20th level, you embody the power of the wilds.",
+                                " Your Strength and Constitution scores increase by",
+                                " 4. Your maximum for those scores is now 24."
+                                ]
+            }
+        ]
+    },
+    
+    {
+        "class_id":"bard", 
+        "weapon_prof":["simple", "hand-crossbow", "longsword", "rapier", "shortsword"], 
+        "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":["light"],
+        "save_prof":["dex", "cha"], 
+        "skills_prof":["acrobatics", "animal-handling", "arcana","athletics", "deception", 
+                        "history", "insight", "intimidation", "investigation", "medicine", 
+                        "nature", "perception", "performance", "persuasion", "religion", 
+                        "sleight-of-hand", "stealth", "survival"],
+
+        "features":[
+            {
+                "feature_name":"bardic-inspiration", "required_lvl":1,
+                "feature_desc":[
+                                "You can inspire others through stirring words or",
+                                " music. To do so, you use a bonus action on your",
+                                " turn to choose one creature other than yourself",
+                                " within 60 feet of you who can hear you. That",
+                                " creature gains one Bardic Inspiration die, a d6.\n",
+
+                                "Once within the next 10 minutes, the creature can",
+                                " roll the die and add the number rolled to one",
+                                " ability check, attack roll, or saving throw it",
+                                " makes. The creature can wait until after it rolls",
+                                " the d20 before deciding to use the Bardic",
+                                " Inspiration die, but must decide before the DM",
+                                " says whether the roll succeeds or fails. Once the",
+                                " Bardic Inspiration die is rolled, it is lost. A",
+                                " creature can have only one Bardic Inspiration die",
+                                " at a time.\n",
+
+                                "You can use this feature a number of times equal",
+                                " to your Charisma modifier (a minimum of once).",
+                                " You regain any expended uses when you finish a",
+                                " long rest.\n",
+
+                                "Your Bardic Inspiration die changes when you reach",
+                                " certain levels in this class. The die becomes a",
+                                " d8 at 5th level, a d10 at 10th level, and a d12",
+                                " at 15th level."
+                                ]               
+            },
+
+            {
+                "feature_name":"jack-of-all-trades", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, you can add half your",
+                                " proficiency bonus, rounded down, to any ability",
+                                " check you make that doesn't already include your",
+                                " proficiency bonus."
+                                ]
+            },
+
+            {
+                "feature_name":"song-of-rest", "required_lvl":2,
+                "feature_desc":[
+                                "Beginning at 2nd level, you can use soothing music",
+                                " or oration to help revitalize your wounded allies",
+                                " during a short rest. If you or any friendly",
+                                " creatures who can hear your performance regain",
+                                " hit points at the end of the short rest by",
+                                " spending one or more Hit Dice, each of those",
+                                " creatures regains an extra 1d6 hit points.\n",
+
+                                "The extra Hit Points increase when you reach",
+                                " certain levels in this class: to 1d8 at 9th level,",
+                                " to 1d10 at 13th level, and to 1d12 at 17th level."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":3,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"expertise", "required_lvl":3,
+                "type":"expertise",
+                "feature_desc":["expertise"]
+            },
+
+            {
+                "feature_name":"font-of-inspiration", "required_lvl":5,
+                "feature_desc":[
+                                "Beginning when you reach 5th level, you regain all",
+                                " of your expended uses of Bardic Inspiration when",
+                                " you finish a short or long rest."
+                                ]
+            },
+
+            {
+                "feature_name":"countercharm", "required_lvl":6,
+                "feature_desc":[
+                                "At 6th level, you gain the ability to use musical",
+                                " notes or words of power to disrupt",
+                                " mind-influencing effects. As an action, you can",
+                                " start a performance that lasts until the end of",
+                                " your next turn. During that time, you and any",
+                                " friendly creatures within 30 feet of you have",
+                                " advantage on saving throws against being",
+                                " frightened or charmed. A creature must be able to",
+                                " hear you to gain this benefit. The performance",
+                                " ends early if you are incapacitated or silenced",
+                                " or if you voluntarily end it (no action required)."
+                                ]
+            },
+
+            {
+                "feature_name":"magical-secrets", "required_lvl":10,
+                "feature_desc":[
+                                "By 10th level, you have plundered magical",
+                                " knowledge from a wide spectrum of disciplines.",
+                                " Choose two spells from any classes, including",
+                                " this one. A spell you choose must be of a level",
+                                " you can cast, as shown on the Bard table, or a",
+                                " cantrip.\n",
+
+                                "The chosen spells count as bard spells for you and",
+                                " are included in the number in the Spells Known",
+                                " column of the Bard table.\n",
+
+                                "You learn two additional spells from any classes",
+                                " at 14th level and again at 18th level."
+                                ]
+            },
+
+            {
+                "feature_name":"superior-inspiration", "required_lvl":20,
+                "feature_desc":[
+                                "At 20th level, when you roll initiative and have",
+                                " no uses of Bardic Inspiration left, you regain",
+                                " one use."
+                                ]
+            }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+            "spells_known":[4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 15, 16, 18, 19, 19, 20, 22, 22, 22],
+            "spell_slots":[[2], [3], [4, 2], [4, 3], [4, 3, 2], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1]]
+        }
+    },
+    
+    {
+        "class_id":"cleric", "weapon_prof":["simple"], "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":["light", "medium", "shield"],
+        "save_prof":["wis", "cha"], 
+        "skills_prof":["history", "insight", "medicine", "persuasion", "religion"],
+
+        "features":[
+            {
+                "feature_name":"subclass", "required_lvl":1,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"channel-divinity", "required_lvl":2,
+                "feature_desc":[
+                                "At 2nd level, you gain the ability to channel",
+                                " divine energy directly from your deity,",
+                                " using that energy to fuel magical effects.",
+                                " You start with two such effects: Turn",
+                                " Undead and an effect determined by your",
+                                " domain. Some domains grant you additional",
+                                " effects as you advance in levels, as noted",
+                                " in the domain description.\n",
+                                
+                                "When you use your Channel Divinity, you",
+                                " choose which effect to create. You must",
+                                " then finish a short or long rest to use your",
+                                " Channel Divinity again.\n",
+                                
+                                "Some Channel Divinity effects require saving",
+                                " throws. When you use such an effect from",
+                                " this class, the DC equals your cleric spell",
+                                " save DC.\n",
+                                
+                                "Beginning at 6th level, you can use your",
+                                " Channel Divinity twice between rests, and",
+                                " beginning at 18th level, you can use it",
+                                " three times between rests. When you finish",
+                                " a short or long rest, you regain your",
+                                " expended uses.\n",
+
+                                "Channel Divinity: Turn Undead\n",
+                                
+                                "As an action, you present your holy symbol",
+                                " and speak a prayer censuring the undead.",
+                                " Each undead that can see or hear you within",
+                                " 30 feet of you must make a Wisdom saving",
+                                " throw. If the creature fails its saving",
+                                " throw, it is turned for 1 minute or until",
+                                " it takes any damage.\n",
+                                
+                                "A turned creature must spend its turns trying",
+                                " to move as far away from you as it can, and",
+                                " it can't willingly move to a space within",
+                                " 30 feet of you. It also can't take",
+                                " reactions. For its action, it can use only",
+                                " the Dash action or try to escape from an",
+                                " effect that prevents it from moving. If",
+                                " there's nowhere to move, the creature can",
+                                " use the Dodge action."
+                                ]
+            },
+
+            {
+                "feature_name":"destroy-undead", "required_lvl":5,
+                "feature_desc":[
+                                "Starting at 5th level, when an undead fails its",
+                                " saving throw against your Turn Undead feature,",
+                                " the creature is instantly destroyed if its",
+                                " challenge rating is at or below a certain",
+                                " threshold, as shown in the Cleric table above."
+                                ]
+            },
+
+            {
+                "feature_name":"divine-intervention", "required_lvl":10,
+                "feature_desc":[
+                                "Beginning at 10th level, you can call on your",
+                                " deity to intervene on your behalf when your need",
+                                " is great.\n",
+
+                                "Imploring your deity's aid requires you to use",
+                                " your action. Describe the assistance you seek,",
+                                " and roll percentile dice. If you roll a number",
+                                " equal to or lower than your cleric level, your",
+                                " deity intervenes. The DM chooses the nature of",
+                                " the intervention; the effect of any cleric spell",
+                                " or cleric domain spell would be appropriate. If",
+                                " your deity intervenes, you can't use this feature",
+                                " again for 7 days. Otherwise, you can use it",
+                                " again after you finish a long rest.\n",
+
+                                "At 20th level, your call for intervention succeeds",
+                                " automatically, no roll required."
+                                ]
+            }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+            "spells_known":[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+            "spell_slots":[[2], [3], [4, 2], [4, 3], [4, 3, 2], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1]]
+        }
+    },
+
+    {
+        "class_id":"druid", 
+        "weapon_prof":["club", "dagger", "dart", "javelin", "mace", "quarterstaff", 
+                        "scimtar", "sickle", "sling", "spear"], 
+        "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":["light", "medium", "shield"],
+        "save_prof":["int", "wis"], 
+        "skills_prof":["arcana", "animal-handling", "insight", "medicine", "nature",
+                        "perception", "religion", "survival"],
+
+        "features":[
+            {
+                "feature_name":"druidic", "required_lvl":1,
+                "feature_desc":[
+                                "You know Druidic, the secret language of druids.",
+                                " You can speak the language and use it to leave",
+                                " hidden messages. You and others who know this",
+                                " language automatically spot such a message.",
+                                " Others spot the message's presence with a",
+                                " successful DC 15 Wisdom (Perception) check but",
+                                " can't decipher it without magic."
+                                ]
+            },
+
+            {
+                "feature_name":"wild-shape", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, you can use your action to",
+                                " magically assume the shape of a beast that you",
+                                " have seen before. You can use this feature twice.",
+                                " You regain expended uses when you finish a short",
+                                " or long rest.\n",
+
+                                "Your druid level determines the beasts you can",
+                                " transform into, as shown in the Beast Shapes",
+                                " table. At 2nd level, for example, you can",
+                                " transform into any beast that has a challenge",
+                                " rating of 1/4 or lower that doesn't have a flying",
+                                " or swimming speed.\n",
+
+                                "You can stay in a beast shape for a number of",
+                                " hours equal to half your druid level",
+                                " (rounded down). You then revert to your normal",
+                                " form unless you expend another use of this",
+                                " feature. You can revert to your normal form",
+                                " earlier by using a bonus action on your turn.",
+                                " You automatically revert if you fall unconscious,",
+                                " drop to 0 hit points, or die.\n",
+
+                                "While you are transformed, the following rules",
+                                " apply:\n",
+
+                                ">Your game statistics are replaced by the",
+                                " statistics of the beast, but you retain your",
+                                " alignment, personality, and Intelligence,",
+                                " Wisdom, and Charisma scores. You also retain all",
+                                " of your skill and saving throw proficiencies,",
+                                " in addition to gaining those of the creature. If",
+                                " the creature has the same proficiency as you and",
+                                " the bonus in its stat block is higher than yours,",
+                                " use the creature's bonus instead of yours. If the",
+                                " creature has any legendary or lair actions, you",
+                                " can't use them.\n",
+
+                                ">When you transform, you assume the beast's hit",
+                                " points and Hit Dice. When you revert to your",
+                                " normal form, you return to the number of hit",
+                                " points you had before you transformed. However,",
+                                " if you revert as a result of dropping to 0 hit",
+                                " points, any excess damage carries over to your",
+                                " normal form, For example, if you take 10 damage",
+                                " in animal form and have only 1 hit point left,",
+                                " you revert and take 9 damage. As long as the",
+                                " excess damage doesn't reduce your normal form to",
+                                " 0 hit points, you aren't knocked unconscious.\n",
+
+                                ">You can't cast spells, and your ability to speak",
+                                " or take any action that requires hands is limited",
+                                " to the capabilities of your beast form.",
+                                " Transforming doesn't break your concentration on",
+                                " a spell you've already cast, however, or prevent",
+                                " you from taking actions that are part of a spell,",
+                                " such as Call Lightning, that you've already",
+                                " cast.\n",
+
+                                ">You retain the benefit of any features from your",
+                                " class, race, or other source and can use them if",
+                                " the new form is physically capable of doing so.",
+                                " However, you can't use any of your special",
+                                " senses, such as darkvision, unless your new form",
+                                " also has that sense.\n",
+
+                                ">You choose whether your equipment falls to the",
+                                " ground in your space, merges into your new form,",
+                                " or is worn by it. Worn equipment functions as",
+                                " normal, but the DM decides whether it is",
+                                " practical for the new form to wear a piece of",
+                                " equipment, based on the creature's shape and",
+                                " size. Your equipment doesn't change size or shape",
+                                " to match the new form, and any equipment that the",
+                                " new form can't wear must either fall to the",
+                                " ground or merge with it. Equipment that merges",
+                                " with the form has no effect until you leave the",
+                                " form."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":2,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"timeless-body", "required_lvl":18,
+                "feature_desc":[
+                                "Starting at 18th level, the primal magic that you",
+                                " wield causes you to age more slowly. For every",
+                                " 10 years that pass, your body ages only 1 year."
+                                ]
+            },
+
+            {
+                "feature_name":"beast-spells", "required_lvl":18,
+                "feature_desc":[
+                                "Beginning at 18th level, you can cast many of",
+                                " your druid spells in any shape you assume using",
+                                " Wild Shape. You can perform the somatic and",
+                                " verbal components of a druid spell while in a",
+                                " beast shape, but you aren't able to provide",
+                                " material components."
+                                ]
+            },
+
+            {
+                "feature_name":"archdruid", "required_lvl":20,
+                "feature_desc":[
+                                "At 20th level, you can use your Wild Shape an",
+                                " unlimited number of times.\n",
+
+                                "Additionally, you can ignore the verbal and",
+                                " somatic components of your druid spells, as well",
+                                " as any material components that lack a cost and",
+                                " aren't consumed by a spell. You gain this benefit",
+                                " in both your normal shape and your beast shape",
+                                " from Wild Shape."
+                                ]
+            }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+            "spells_known":[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+            "spell_slots":[[2], [3], [4, 2], [4, 3], [4, 3, 2], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1]]
+        }
+    },    
+
+    {
+        "class_id":"fighter", "weapon_prof":["simple", "martial"], "hit_die":10,
+        "hit_increment":6,
+        "armor_prof":["light", "medium", "heavy", "shield"],
+        "save_prof":["str", "con"], 
+        "skills_prof":["acrobatics", "animal-handling", "athletics", "history", "insight",
+                        "intimidation", "perception", "survival"],
+        
+        "features":[{
+                        "feature_name":"fighting-style", "required_lvl":1,
+                        "type":"fighting-styles",
+                        "feature_desc": ["You get your fighting style here"]
+                    },
+
+                    {
+                        "feature_name":"second-wind", "required_lvl":1,
+                        "feature_desc":[
+                                        "You have a limited well of stamina that",
+                                        " you can draw on to protect yourself from",
+                                        " harm. On your turn, you can use a bonus",
+                                        " action to regain hit points equal to ",
+                                        "1d10 + your fighter level.\n",
+
+                                        "Once you use this feature, you must",
+                                        " finish a short or long rest before you",
+                                        " can use it again."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"action-surge", "required_lvl":2,
+                        "feature_desc":[
+                                        "Starting at 2nd level, you can push",
+                                        " yourself beyond your normal limits for a",
+                                        " moment. On your turn, you can take one",
+                                        " additional action.\n",
+
+                                        "Once you use this feature, you must finish",
+                                        " a short or long rest before you can use",
+                                        " it again. Starting at 17th level, you can",
+                                        " use it twice before a rest, but only once",
+                                        " on the same turn."
+                                        ]
+                    },
+                    
+                    {
+                        "feature_name":"subclass", "required_lvl":3,
+                        "type":"subclass",
+                        "feature_desc":["subclass"]
+                    },
+                        
+                    {
+                        "feature_name":"extra-attack", "required_lvl":5,
+                        "feature_desc":[
+                                        "Beginning at 5th level, you can attack",
+                                        " twice, instead of once, whenever you take",
+                                        " the Attack action on your turn.\n",
+
+                                        "The number of attacks increases to three",
+                                        " when you reach 11th level in this class",
+                                        " and to four when you reach 20th level in",
+                                        " this class."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"indomitable", "required_lvl":9,
+                        "feature_desc":[
+                                        "Beginning at 9th level, you can reroll a",
+                                        " saving throw that you fail. If you do so,",
+                                        " you must use the new roll, and you can't",
+                                        " use this feature again until you finish",
+                                        " a long rest.\n",
+
+                                        "You can use this feature twice between",
+                                        " long rests starting at 13th level and",
+                                        " three times between long rests starting",
+                                        " at 17th level."
+                                        ]
+                    }
+                    ]
+    },
+
+    {
+        "class_id":"monk", "weapon_prof":["simple", "shortsword"], "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":[],
+        "save_prof":["str", "dex"], 
+        "skills_prof":["acrobatics", "athletics", "history", "insight", "religion",
+                        "stealth"],
+
+        "features":[
+            {
+                "feature_name":"unarmored-defense", "required_lvl":1,
+                "feature_desc":[
+                                "Beginning at 1st level, while you are wearing",
+                                " no armor and not wielding a shield, your AC",
+                                " equals 10 + your Dexterity modifier +",
+                                " your Wisdom modifier."
+                                ]
+            },
+
+            {
+                "feature_name":"martial-arts", "required_lvl":1,
+                "feature_desc":[
+                                "At 1st level, your practice of martial arts",
+                                " gives you mastery of combat styles that use",
+                                " unarmed strikes and monk weapons, which are",
+                                " shortswords and any simple melee weapons that",
+                                " don't have the two-handed or heavy",
+                                " property.\n",
+
+                                "You gain the following benefits while you are",
+                                " unarmed or wielding only monk weapons and",
+                                " you aren't wearing armor or wielding a",
+                                " shield:\n",
+
+                                ">You can use Dexterity instead of Strength",
+                                " for the attack and damage rolls of your",
+                                " unarmed strikes and monk weapons.\n",
+
+                                ">You can roll a d4 in place of the normal",
+                                " damage of your unarmed strike or monk weapon.",
+                                " This die changes as you gain monk levels, as",
+                                " shown in the Martial Arts column of the Monk",
+                                " table.\n",
+
+                                ">When you use the Attack action with an",
+                                " unarmed strike or a monk weapon on your turn",
+                                ", you can make one unarmed strike as a bonus",
+                                " action. For example, if you take the Attack",
+                                " action and attack with a quarterstaff, you",
+                                " can also make an unarmed strike as a bonus",
+                                " action, assuming you haven't already taken",
+                                " a bonus action this turn.\n",
+
+                                "Certain monasteries use specialized forms of",
+                                " the monk weapons. For example, you might use",
+                                " a club that is two lengths of wood connected",
+                                " by a short chain (called a nunchaku) or a",
+                                " sickle with a shorter, straighter blade",
+                                " (called a kama). Whatever name you use for",
+                                " a monk weapon, you can use the game",
+                                " statistics provided for the weapon on the",
+                                " Weapons page."
+                                ]
+            },
+
+            {
+                "feature_name":"ki", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, your training allows",
+                                " you to harness the mystic energy of ki.",
+                                " Your access to this energy is represented",
+                                " by a number of ki points. Your monk level",
+                                " determines the number of points you have,",
+                                " as shown in the Ki Points column of the Monk",
+                                " table.\n",
+
+                                "You can spend these points to fuel various",
+                                " ki features. You start knowing three such",
+                                " features: Flurry of Blows, Patient Defense,",
+                                " and Step of the Wind. You learn more ki",
+                                " features as you gain levels in this class.\n",
+
+                                "When you spend a ki point, it is unavailable",
+                                " until you finish a short or long rest, at",
+                                " the end of which you draw all of your",
+                                " expended ki back into yourself. You must",
+                                " spend at least 30 minutes of the rest",
+                                " meditating to regain your ki points.\n",
+
+                                "Some of your ki features require your target",
+                                " to make a saving throw to resist the",
+                                " feature's effects. The saving throw DC is",
+                                " calculated as follows:\n",
+
+                                "Ki save DC = 8 + your proficiency bonus +",
+                                " your Wisdom modifier\n",
+
+                                ">Flurry of Blows. Immediately after you take",
+                                " the Attack action on your turn, you can",
+                                " spend 1 ki point to make two unarmed strikes",
+                                " as a bonus action.\n",
+
+                                ">Patient Defense. You can spend 1 ki point to",
+                                " take the Dodge action as a bonus action on",
+                                " your turn.\n",
+
+                                ">Step of the Wind. You can spend 1 ki point",
+                                " to take the Disengage or Dash action as a",
+                                " bonus action on your turn, and your jump",
+                                " distance is doubled for the turn."
+                                ]
+            },
+
+            {
+                "feature_name":"unarmored-movement", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, your speed increases",
+                                " by 10 feet while you are not wearing armor",
+                                " or wielding a shield. This bonus increases",
+                                " when you reach certain monk levels, as shown",
+                                " in the Monk table.\n",
+
+                                "At 9th level, you gain the ability to move",
+                                " along vertical surfaces and across liquids",
+                                " on your turn without falling during the",
+                                " move."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":3,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"deflect-missiles", "required_lvl":3,
+                "feature_desc":[
+                                "Starting at 3rd level, you can use your",
+                                " reaction to deflect or catch the missile",
+                                " when you are hit by a ranged weapon attack.",
+                                " When you do so, the damage you take from the",
+                                " attack is reduced by 1d10 + your Dexterity",
+                                " modifier + your monk level.\n",
+
+                                "If you reduce the damage to 0, you can catch",
+                                " the missile if it is small enough for you",
+                                " to hold in one hand and you have at least",
+                                " one hand free. If you catch a missile in",
+                                " this way, you can spend 1 ki point to make",
+                                " a ranged attack with a range of 20/60 using",
+                                " the weapon or piece of ammunition you just",
+                                " caught, as part of the same reaction. You",
+                                " make this attack with proficiency,",
+                                " regardless of your weapon proficiencies, and",
+                                " the missile counts as a monk weapon for the",
+                                " attack."
+                                ]
+            },
+
+            {
+                "feature_name":"slow-fall", "required_lvl":4,
+                "feature_desc":[
+                                "Beginning at 4th level, you can use your",
+                                " reaction when you fall to reduce any falling",
+                                " damage you take by an amount equal to five",
+                                " times your monk level."
+                                ]
+
+            },
+
+            {
+                "feature_name":"extra-attack", "required_lvl":5,
+                "feature_desc":[
+                                "Beginning at 5th level, you can attack twice,",
+                                " instead of once, whenever you take the",
+                                " Attack action on your turn."
+                                ]
+            },
+
+            {
+                "feature_name":"stunning-strike", "required_lvl":5,
+                "feature_desc":[
+                                "Starting at 5th level, you can interfere",
+                                " with the flow of ki in an opponent's body.",
+                                " When you hit another creature with a melee",
+                                " weapon attack, you can spend 1 ki point to",
+                                " attempt a stunning strike. The target must",
+                                " succeed on a Constitution saving throw or",
+                                " be stunned until the end of your next turn."
+                                ]
+            },
+
+            {
+                "feature_name":"ki-empowered-strikes", "required_lvl":6,
+                "feature_desc":[
+                                "Starting at 6th level, your unarmed strikes",
+                                " count as magical for the purpose of",
+                                " overcoming resistance and immunity to",
+                                " nonmagical attacks and damage."
+                                ]
+            },
+
+            {
+                "feature_name":"evasion", "required_lvl":7,
+                "feature_desc":[
+                                "At 7th level, your instinctive agility lets",
+                                " you dodge out of the way of certain area",
+                                " effects, such as a blue dragon's lightning",
+                                " breath or a fireball spell. When you are",
+                                " subjected to an effect that allows you to",
+                                " make a Dexterity saving throw to take only",
+                                " half damage, you instead take no damage if",
+                                " you succeed on the saving throw, and only",
+                                " half damage if you fail."
+                                ]
+            },
+
+            {
+                "feature_name":"stillness-of-mind", "required_lvl":7,
+                "feature_desc":[
+                                "Starting at 7th level, you can use your",
+                                " action to end one effect on yourself that",
+                                " is causing you to be charmed or frightened."
+                                ]
+            },
+
+            {
+                "feature_name":"purity-of-body", "required_lvl":10,
+                "feature_desc":[
+                                "At 10th level, your mastery of the ki",
+                                " flowing through you makes you immune to",
+                                " disease and poison."
+                                ]
+            },
+
+            {
+                "feature_name":"tongue-of-the-sun-and-moon", "required_lvl":13,
+                "feature_desc":[
+                                "Starting at 13th level, you learn to touch",
+                                " the ki of other minds so that you understand",
+                                " all spoken languages. Moreover, any creature",
+                                " that can understand a language can",
+                                " understand what you say."
+                                ]
+            },
+
+            {
+                "feature_name":"diamond-soul", "required_lvl":14,
+                "feature_desc":[
+                                "Beginning at 14th level, your mastery of ki",
+                                " grants you proficiency in all saving",
+                                " throws.\n",
+
+                                "Additionally, whenever you make a saving",
+                                " throw and fail, you can spend 1 ki point to",
+                                " reroll it and take the second result."
+                                ]
+            },
+
+            {
+                "feature_name":"tireless-body", "required_lvl":15,
+                "feature_desc":[
+                                "At 15th level, your ki sustains you so that",
+                                " you suffer none of the frailty of old age,",
+                                " and you can't be aged magically. You can",
+                                " still die of old age, however. In addition,",
+                                " you no longer need food or water."
+                                ]
+            },
+
+            {
+                "feature_name":"empty-body", "required_lvl":18,
+                "feature_desc":[
+                                "Beginning at 18th level, you can use your",
+                                " action to spend 4 ki points to become",
+                                " invisible for 1 minute. During that time,",
+                                " you also have resistance to all damage but",
+                                " force damage.",
+
+                                "Additionally, you can spend 8 ki points to",
+                                " cast the astral projection spell, without",
+                                " needing material components. When you do so,",
+                                " you can't take any other creatures with you."
+                                ]
+            },
+
+            {
+                "feature_name":"perfect-self", "required_lvl":20,
+                "feature_desc":[
+                                "At 20th level, when you roll for initiative",
+                                " and have no ki points remaining, you regain",
+                                " 4 ki points."
+                                ]
+            }
+        ]
+    },
+    
+    {
+        "class_id":"paladin", "weapon_prof":["simple", "martial"], "hit_die":10,
+        "hit_increment":6,
+        "armor_prof":["light", "medium", "heavy", "shield"],
+        "save_prof":["wis", "cha"], 
+        "skills_prof":["athletics", "insight", "intimidation", "medicine", "persuasion",
+                        "religion"],
+
+        "features":[
+            {
+                "feature_name":"divine-sense", "required_lvl":1,
+                "feature_desc":[
+                                "The presence of strong evil registers on your",
+                                " senses like a noxious odor, and powerful",
+                                " good rings like heavenly music in your ears.",
+                                " As an action, you can open your awareness",
+                                " to detect such forces. Until the end of your",
+                                " next turn, you know the location of any",
+                                " celestial, fiend, or undead within 60 feet",
+                                " of you that is not behind total cover. You",
+                                " know the type (celestial, fiend, or undead)",
+                                " of any being whose presence you sense, but",
+                                " not its identity (the vampire Count Strahd",
+                                " von Zarovich, for instance). Within the same",
+                                " radius, you also detect the presence of any",
+                                " place or object that has been consecrated",
+                                " or desecrated, as with the Hallow spell.\n",
+
+                                "You can use this feature a number of times",
+                                " equal to 1 + your Charisma modifier. When",
+                                " you finish a long rest, you regain all",
+                                " expended uses."
+                                ]
+            },
+
+            {
+                "feature_name":"lay-on-hands", "required_lvl":1,
+                "feature_desc":[
+                                "Your blessed touch can heal wounds. You have",
+                                " a pool of healing power that replenishes",
+                                " when you take a long rest. With that pool,",
+                                " you can restore a total number of hit points",
+                                " equal to your paladin level x 5.\n",
+
+                                "As an action, you can touch a creature and",
+                                " draw power from the pool to restore a number",
+                                " of hit points to that creature, up to the",
+                                " maximum amount remaining in your pool.\n",
+
+                                "Alternatively, you can expend 5 hit points",
+                                " from your pool of healing to cure the target",
+                                " of one disease or neutralize one poison",
+                                " affecting it. You can cure multiple diseases",
+                                " and neutralize multiple poisons with a",
+                                " single use of Lay on Hands, expending hit",
+                                " points separately for each one.\n",
+
+                                "This feature has no effect on undead and",
+                                " constructs."
+                                ]
+            },
+
+            {
+                "feature_name":"fighting-style", "required_lvl":2,
+                "type":"fighting-styles",
+                "feature_desc":"You get your fighting style here"
+            },
+
+            {
+                "feature_name":"divine-smite", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, when you hit a",
+                                " creature with a melee weapon attack, you can",
+                                " expend one spell slot to deal radiant damage",
+                                " to the target, in addition to the weapon's",
+                                " damage. The extra damage is 2d8 for a",
+                                " 1st-level spell slot, plus 1d8 for each",
+                                " spell level higher than 1st, to a maximum",
+                                " of 5d8. The damage increases by 1d8 if the",
+                                " target is an undead or a fiend, to a maximum",
+                                " of 6d8."
+                                ]
+            },
+
+            {
+                "feature_name":"divine-health", "required_lvl":3,
+                "feature_desc":[
+                                "By 3rd level, the divine magic flowing",
+                                " through you makes you immune to disease."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":3,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"extra-attack", "required_lvl":5,
+                "feature_desc":[
+                                "Beginning at 5th level, you can attack twice,",
+                                " instead of once, whenever you take the",
+                                " Attack action on your turn."
+                                ]
+            },
+
+            {
+                "feature_name":"aura-of-protection", "required_lvl":6,
+                "feature_desc":[
+                                "Starting at 6th level, whenever you or a",
+                                " friendly creature within 10 feet of you",
+                                " must make a saving throw, the creature gains",
+                                " a bonus to the saving throw equal to your",
+                                " Charisma modifier",
+                                " (with a minimum bonus of +1). You must be",
+                                " conscious to grant this bonus.\n",
+
+                                "At 18th level, the range of this aura",
+                                " increases to 30 feet."
+                                ]
+            },
+
+            {
+                "feature_name":"aura-of-courage", "required_lvl":10,
+                "feature_desc":[
+                                "Starting at 10th level, you and friendly",
+                                " creatures within 10 feet of you can't be",
+                                " frightened while you are conscious.\n",
+
+                                "At 18th level, the range of this aura",
+                                " increases to 30 feet."
+                                ]
+            },
+
+            {
+                "feature_name":"improved-divine-smite", "required_lvl":11,
+                "feature_desc":[
+                                "By 11th level, you are so suffused with",
+                                " righteous might that all your melee weapon",
+                                " strikes carry divine power with them.",
+                                " Whenever you hit a creature with a melee",
+                                " weapon, the creature takes an extra 1d8",
+                                " radiant damage."
+                                ]
+            },
+
+            {
+                "feature_name":"cleansing-touch", "required_lvl":14,
+                "feature_desc":[
+                                "Beginning at 14th level, you can use your",
+                                " action to end one spell on yourself or on",
+                                " one willing creature that you touch.\n",
+
+                                "You can use this feature a number of times",
+                                " equal to your Charisma modifier",
+                                " (a minimum of once). You regain expended",
+                                " uses when you finish a long rest."
+                                ]
+            }
+        ],
+        
+        "spellcasting":{
+            "spells_known":[0, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13],
+            "spell_slots":[[0], [2], [3], [3], [4, 2], [4, 2], [4, 3], [4, 3], [4, 3, 2], [4, 3, 2], [4, 3, 3], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2]]
+        }
+    },
+
+    {
+        "class_id":"ranger", "weapon_prof":["simple", "martial"], "hit_die":10,
+        "hit_increment":6,
+        "armor_prof":["light", "medium", "shield"],
+        "save_prof":["str", "dex"], 
+        "skills_prof":["animal-handling", "athletics", "insight", "investigation", 
+                        "nature", "perception", "stealth", "survival"],
+
+        "features":[
+            {
+                "feature_name":"favored-foe", "required_lvl":1,
+                "feature_desc":[
+                                "When you hit a creature with an attack roll,",
+                                " you can call on your mystical bond with",
+                                " nature to mark the target as your favored",
+                                " enemy for 1 minute or until you lose your",
+                                " concentration",
+                                " (as if you were concentrating on a spell).\n",
+
+                                "The first time on each of your turns that",
+                                " you hit the favored enemy and deal damage",
+                                " to it, including when you mark it, you",
+                                " increase that damage by 1d4.\n",
+
+                                "You can use this feature to mark a favored",
+                                " enemy a number of times equal to your",
+                                " proficiency bonus, and you regain all",
+                                " expended uses when you finish a long rest.\n",
+
+                                "This feature's extra damage increases when",
+                                " you reach certain levels in this class:",
+                                " to 1d6 at 6th level and to 1d8 at 14th",
+                                " level."
+                                ]
+            },
+
+            {
+                "feature_name":"deft-explorer", "required_lvl":1,
+                "type":"expertise",
+                "feature_desc":[
+                                "You are an unsurpassed explorer and survivor,",
+                                " both in the wilderness and in dealing with",
+                                " others on your travels. You gain the Canny",
+                                " benefit below, and you gain an additional",
+                                " benefit when you reach 6th level and 10th",
+                                " level in this class.\n",
+
+                                "Canny (1st Level)\n",
+
+                                "Choose one of your skill proficiencies. Your",
+                                " proficiency bonus is doubled for any ability",
+                                " check you make using the chosen skill.\n",
+
+                                "You can also speak, read, and write 2",
+                                " additional languages of your choice."
+                                ]
+            },
+
+            {
+                "feature_name":"fighting-style", "required_lvl":2,
+                "type":"fighting-styles",
+                "feature_desc":"You get your fighting style here"
+            },
+
+            {
+                "feature_name":"primeval-awareness", "required_lvl":2,
+                "feature_desc":[
+                                "Beginning at 3rd level, you can use your",
+                                " action and expend one ranger spell slot to",
+                                " focus your awareness on the region around",
+                                " you. For 1 minute per level of the spell",
+                                " slot you expend, you can sense whether the",
+                                " following types of creatures are present",
+                                " within 1 mile of you: aberrations,",
+                                " celestials, dragons, elementals, fey,",
+                                " fiends, and undead. This feature doesn’t",
+                                " reveal the creatures’ location or number."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":3,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"extra-attack", "required_lvl":5,
+                "feature_desc":[
+                                "Beginning at 5th level, you can attack twice,",
+                                " instead of once, whenever you take the",
+                                " Attack action on your turn."
+                                ]
+            },
+
+            {
+                "feature_name":"roving", "required_lvl":6,
+                "feature_desc":[
+                                "Your walking speed increases by 5, and you",
+                                " gain a climbing speed and a swimming speed",
+                                " equal to your walking speed."
+                                ]
+
+            },
+
+            {
+                "feature_name":"lands-stride", "required_lvl":8,
+                "feature_desc":[
+                                "Starting at 8th level, moving through",
+                                " nonmagical difficult terrain costs you no",
+                                " extra movement. You can also pass through",
+                                " nonmagical plants without being slowed by",
+                                " them and without taking damage from them if",
+                                " they have thorns, spines, or a similar",
+                                " hazard.\n",
+
+                                "In addition, you have advantage on saving",
+                                " throws against plants that are magically",
+                                " created or manipulated to impede movement,",
+                                " such as those created by the Entangle spell."
+                                ]
+            },
+
+            {
+                "feature_name":"tireless", "required_lvl":10,
+                "feature_desc":[
+                                "As an action, you can give yourself a number",
+                                " of temporary hit points equal to 1d8 + your",
+                                " Wisdom modifier",
+                                " (minimum of 1 temporary hit point). You can",
+                                " use this action a number of times equal to",
+                                " your proficiency bonus, and you regain all",
+                                " expended uses when you finish a long",
+                                " rest.\n",
+
+                                "In addition, whenever you finish a short",
+                                " rest, your exhaustion level, if any, is",
+                                " decreased by 1."
+                                ]
+            },
+
+            {
+                "feature_name":"hide-in-plain-sight", "required_lvl":10,
+                "feature_desc":[
+                                "Starting at 10th level, you can spend 1",
+                                " minute creating camouflage for yourself. You",
+                                " must have access to fresh mud, dirt, plants,",
+                                " soot, and other naturally occurring",
+                                " materials with which to create your",
+                                " camouflage.\n",
+
+                                "Once you are camouflaged in this way, you can",
+                                " try to hide by pressing yourself up against",
+                                " a solid surface, such as a tree or wall,",
+                                " that is at least as tall and wide as you",
+                                " are. You gain a +10 bonus to Dexterity",
+                                " (Stealth) checks as long as you remain there",
+                                " without moving or taking actions. Once you",
+                                " move or take an action or a reaction, you",
+                                " must camouflage yourself again to gain this",
+                                " benefit."
+                                ]
+            },
+
+            {
+                "feature_name":"vanish", "required_lvl":14,
+                "feature_desc":[
+                                "Starting at 14th level, you can use the Hide",
+                                " action as a bonus action on your turn. Also,",
+                                " you can't be tracked by nonmagical means,",
+                                " unless you choose to leave a trail."
+                                ]
+            },
+
+            {
+                "feature_name":"feral-senses", "required_lvl":18,
+                "feature_desc":[
+                                "At 18th level, you gain preternatural senses",
+                                " that help you fight creatures you can't see.",
+                                " When you attack a creature you can't see,",
+                                " your inability to see it doesn't impose",
+                                " disadvantage on your attack rolls against",
+                                " it.\n",
+
+                                "You are also aware of the location of any",
+                                " invisible creature within 30 feet of you,",
+                                " provided that the creature isn't hidden from",
+                                " you and you aren't blinded or deafened."
+                                ]
+            }
+        ],
+
+        "spellcasting":{
+            "spells_known":[0, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13],
+            "spell_slots":[[0], [2], [3], [3], [4, 2], [4, 2], [4, 3], [4, 3], [4, 3, 2], [4, 3, 2], [4, 3, 3], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2]]
+        }
+    },
+
+    {
+        "class_id":"rogue", 
+        "weapon_prof":["simple", "hand-crossbow", "longsword", "rapier", "shortsword"], 
+        "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":["light"],
+        "save_prof":["dex", "int"], 
+        "skills_prof":["acrobatics", "athletics", "deception", "insight", "intimidation",
+                        "investigation", "perception", "performance", "persuasion", 
+                        "sleight-of-hand", "stealth"],
+
+        "features":[
+            {
+                "feature_name":"expertise", "required_lvl":1,
+                "type":"expertise",
+                "feature_desc":["expertise"]
+            },
+
+            {
+                "feature_name":"sneak-attack", "required_lvl":1,
+                "feature_desc":[
+                                "Beginning at 1st level, you know how to",
+                                " strike subtly and exploit a foe's",
+                                " distraction. Once per turn, you can deal an",
+                                " extra 1d6 damage to one creature you hit",
+                                " with an attack if you have advantage on the",
+                                " attack roll. The attack must use a finesse",
+                                " or a ranged weapon.\n",
+
+                                "You don't need advantage on the attack roll",
+                                " if another enemy of the target is within 5",
+                                " feet of it, that enemy isn't incapacitated,",
+                                " and you don't have disadvantage on the",
+                                " attack roll.\n",
+
+                                "The amount of the extra damage increases as",
+                                " you gain levels in this class, as shown in the",
+                                " Sneak Attack column of the Rogue table."
+                                ]
+            },
+
+            {
+                "feature_name":"thieves-cant", "required_lvl":1,
+                "feature_desc":[
+                                "During your rogue training you learned",
+                                " thieves' cant, a secret mix of dialect,",
+                                " jargon, and code that allows you to hide",
+                                " messages in seemingly normal conversation.",
+                                " Only another creature that knows thieves'",
+                                " cant understands such messages. It takes",
+                                " four times longer to convey such a message",
+                                " than it does to speak the same idea",
+                                " plainly.\n",
+
+                                "In addition, you understand a set of secret",
+                                " signs and symbols used to convey short,",
+                                " simple messages, such as whether an area is",
+                                " dangerous or the territory of a thieves'",
+                                " guild, whether loot is nearby, or whether",
+                                " the people in an area are easy marks or will",
+                                " provide a safe house for thieves on the run."
+                                ]
+            },
+
+            {
+                "feature_name":"cunning-action", "required_lvl":2,
+                "feature_desc":[
+                                "Starting at 2nd level, your quick thinking",
+                                " and agility allow you to move and act",
+                                " quickly. You can take a bonus action on each",
+                                " of your turns in combat. This action can be",
+                                " used only to take the Dash, Disengage, or",
+                                " Hide action."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":3,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"uncanny-dodge", "required_lvl":5,
+                "feature_desc":[
+                                "Starting at 5th level, when an attacker that",
+                                " you can see hits you with an attack, you",
+                                " can use your reaction to halve the attack's",
+                                " damage against you."
+                                ]
+            },
+
+            {
+                "feature_name":"evasion", "required_lvl":7,
+                "feature_desc":[
+                                "Beginning at 7th level, you can nimbly dodge",
+                                " out of the way of certain area effects, such",
+                                " as a red dragon's fiery breath or an Ice",
+                                " Storm spell. When you are subjected to an",
+                                " effect that allows you to make a Dexterity",
+                                " saving throw to take only half damage, you",
+                                " instead take no damage if you succeed on the",
+                                " saving throw, and only half damage if you",
+                                " fail."
+                                ]
+            },
+
+            {
+                "feature_name":"reliable-talent", "required_lvl":11,
+                "feature_desc":[
+                                "By 11th level, you have refined your chosen",
+                                " skills until they approach perfection."
+                                ," Whenever you make an ability check that",
+                                " lets you add your proficiency bonus, you",
+                                " can treat a d20 roll of 9 or lower as a 10."
+                                ]
+            },
+
+            {
+                "feature_name":"blindsense", "required_lvl":14,
+                "feature_desc":[
+                                "Starting at 14th level, if you are able to",
+                                " hear, you are aware of the location of any",
+                                " hidden or invisible creature within 10 feet",
+                                " of you."
+                                ]
+            },
+
+            {
+                "feature_name":"slippery-mind", "required_lvl":15,
+                "feature_desc":[
+                                "By 15th level, you have acquired greater",
+                                " mental strength. You gain proficiency in",
+                                " Wisdom saving throws."
+                                ]
+            }
+        ]
+    },
+
+    {
+        "class_id":"sorcerer", 
+        "weapon_prof":["dagger", "dart", "sling", "quarterstaff", "light-crossbow"], 
+        "hit_die":6,
+        "hit_increment":4,
+        "armor_prof":[],
+        "save_prof":["con", "cha"], 
+        "skills_prof":["arcana", "deception", "insight", "intimidation", "persuasion",
+                        "religion"],
+
+        "features":[{
+                        "feature_name":"sorcerous-origin", "required_lvl":1,
+                        "type":"subclass",
+                        "feature_desc":["Choose a sorcerous origin, which describes the source of your innate magical power. Your choice grants you features when you choose it at 1st level and again at 6th, 14th, and 18th level."]
+                    },
+
+                    {
+                        "feature_name":"font-of-magic", "required_lvl":2,
+                        "feature_desc":[
+                                        "At 2nd level, you tap into a deep",
+                                        " wellspring of magic within yourself. This",
+                                        " wellspring is represented by sorcery",
+                                        " points, which allow you to create a",
+                                        " variety of magical effects.\n",
+
+                                        ">Sorcery Points. You have 2 sorcery",
+                                        " points, and you gain more as you reach",
+                                        " higher levels, as shown in the Sorcery",
+                                        " Points column of the Sorcerer table. You",
+                                        " can never have more sorcery points than",
+                                        " shown on the table for your level. You",
+                                        " regain all spent sorcery points when you",
+                                        " finish a long rest.\n",
+
+                                        ">Flexible Casting. You can use your",
+                                        " sorcery points to gain additional spell",
+                                        " slots, or sacrifice spell slots to gain",
+                                        " additional sorcery points. You learn",
+                                        " other ways to use your sorcery points as",
+                                        " you reach higher levels.\n",
+
+                                        "  )Creating Spell Slots. You can transform",
+                                        " unexpended sorcery points into one spell",
+                                        " slot as a bonus action on your turn. The",
+                                        " Creating Spell Slots table shows the cost",
+                                        " of creating a spell slot of a given",
+                                        " level. You can create spell slots no",
+                                        " higher in level than 5th. Any spell slot",
+                                        " you create with this feature vanishes",
+                                        " when you finish a long rest.\n",
+
+                                        "  )Converting a Spell Slot to Sorcery",
+                                        " Points. As a bonus action on your turn,",
+                                        " you can expend one spell slot and gain a",
+                                        " number of sorcery points equal to the",
+                                        " slot's level."
+                                        ]
+                    },
+
+                    {
+                        "feature_name":"metamagic", "required_lvl":3,
+                        "type":"metamagic",
+                        "feature_desc":["At 3rd level, you gain the ability to twist your spells to suit your needs. You gain two of the following Metamagic options of your choice. You gain another one at 10th and 17th level.\nYou can use only one Metamagic option on a spell when you cast it, unless otherwise noted."]
+                    },
+
+                    {
+                        "required_lvl": 3,
+                        "type":"metamagic"
+                    },
+
+                    {
+                        "required_lvl":10,
+                        "type":"metamagic"
+                    },
+
+                    {
+                        "required_lvl":17,
+                        "type":"metamagic"
+                    },
+
+                    {
+                        "feature_name":"sorcerous-restoration", "required_lvl":20,
+                        "feature_desc":[
+                                        "At 20th level, you regain 4 expended",
+                                        " sorcery points whenever you finish a",
+                                        " short rest."
+                                        ]
+                    }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6],
+            "spells_known":[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 12, 13, 13, 14, 14, 15, 15, 15, 15],
+            "spell_slots":[[2], [3], [4, 2], [4, 3], [4, 3, 2], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 3, 1, 1, 1, 1], [4, 3, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 3, 2, 2, 1, 1]]
+        }
+    },
+
+    {
+        "class_id":"warlock", "weapon_prof":["simple"], "hit_die":8,
+        "hit_increment":5,
+        "armor_prof":["light"],
+        "save_prof":["wis", "cha"], 
+        "skills_prof":["arcana", "deception", "history", "intimidation", "investigation",
+                        "nature", "religion"],
+
+        "features":[
+            {
+                "feature_name":"subclass", "required_lvl":1,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"eldritch-invocations", "required_lvl":2,
+                "type":"eldritch-invocations",
+                "feature_desc":[
+                                "In your study of occult lore, you have",
+                                " unearthed Eldritch Invocations, fragments",
+                                " of forbidden knowledge that imbue you with",
+                                " an abiding magical ability.\n",
+
+                                "At 2nd level, you gain two eldritch",
+                                " invocations of your choice. When you gain",
+                                " certain warlock levels, you gain additional",
+                                " invocations of your choice, as shown in the",
+                                " Invocations Known column of the Warlock",
+                                " table. A level prerequisite refers to your",
+                                " level in this class.\n",
+
+                                "Additionally, when you gain a level in this",
+                                " class, you can choose one of the invocations",
+                                " you know and replace it with another",
+                                " invocation that you could learn at that",
+                                " level."
+                                ]
+            },
+
+            {
+                "required_lvl":2,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "feature_name":"pact-boon", "required_lvl":3,
+                "type":"pact-boons",
+                "feature_desc":[
+                                "At 3rd level, your otherworldly patron",
+                                " bestows a gift upon you for your loyal",
+                                " service. You gain one of the following",
+                                " features of your choice."
+                                ]
+            },
+
+            {
+                "required_lvl":5,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "required_lvl":7,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "required_lvl":9,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "feature_name":"mystic-arcanum", "required_lvl":11,
+                "feature_desc":[
+                                "At 11th level, your patron bestows upon you",
+                                " a magical secret called an arcanum.",
+                                " Choose one 6th-level spell from the warlock",
+                                " spell list as this arcanum.\n",
+
+                                "You can cast your arcanum spell once without",
+                                " expending a spell slot. You must finish a",
+                                " long rest before you can do so again.\n",
+
+                                "At higher levels, you gain more warlock",
+                                " spells of your choice that can be cast in",
+                                " this way: one 7th-level spell at 13th level,",
+                                " one 8th-level spell at 15th level, and one",
+                                " 9th-level spell at 17th level. You regain",
+                                " all uses of your Mystic Arcanum when you",
+                                " finish a long rest."
+                                ]
+            },
+
+            {
+                "required_lvl":12,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "required_lvl":15,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "required_lvl":18,
+                "type":"eldritch-invocations"
+            },
+
+            {
+                "feature_name":"eldritch-master", "required_lvl":20,
+                "feature_desc":[
+                                "At 20th level, you can draw on your inner",
+                                " reserve of mystical power while entreating",
+                                " your patron to regain expended spell slots.",
+                                " You can spend 1 minute entreating your",
+                                " patron for aid to regain all your expended",
+                                " spell slots from your Pact Magic feature.",
+                                " Once you regain spell slots with this",
+                                " feature, you must finish a long rest before",
+                                " you can do so again."
+                                ]
+            }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+            "spells_known":[2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15],
+            "spell_slots":[[1], [2], [0, 2], [0, 2], [0, 0, 2], [0, 0, 2], [0, 0, 0, 2], [0, 0, 0, 2], [0, 0, 0, 0, 2], [0, 0, 0, 0, 2], [0, 0, 0, 0, 3], [0, 0, 0, 0, 3], [0, 0, 0, 0, 3], [0, 0, 0, 0, 3], [0, 0, 0, 0, 3], [0, 0, 0, 0, 3], [0, 0, 0, 0, 4], [0, 0, 0, 0, 4], [0, 0, 0, 0, 4], [0, 0, 0, 0, 4]]
+        }
+    },
+
+    {
+        "class_id":"wizard", "weapon_prof":["simple", "martial"], "hit_die":10,
+        "hit_increment":6,
+        "armor_prof":[],
+        "save_prof":["str", "con"], 
+        "skills_prof":["acrobatics", "animal-handling", "athletics", "history", "insight",
+                        "intimidation", "perception", "survival"],
+
+        "features":[
+            {
+                "feature_name":"arcane-recovery", "required_lvl":1,
+                "feature_desc":[
+                                "You have learned to regain some of your",
+                                " magical energy by studying your spellbook.",
+                                " Once per day when you finish a short rest,",
+                                " you can choose expended spell slots to",
+                                " recover. The spell slots can have a",
+                                " combined level that is equal to or less than",
+                                " half your wizard level (rounded up), and",
+                                " none of the slots can be 6th level or",
+                                " higher.\n",
+
+                                "For example, if you're a 4th-level wizard,",
+                                " you can recover up to two levels worth of",
+                                " spell slots. You can recover either a",
+                                " 2nd-level spell slot or two 1st-level spell",
+                                " slots."
+                                ]
+            },
+
+            {
+                "feature_name":"subclass", "required_lvl":2,
+                "type":"subclass",
+                "feature_desc":["subclass"]
+            },
+
+            {
+                "feature_name":"spell-mastery", "required_lvl":18,
+                "feature_desc":[
+                                "At 18th level, you have achieved such mastery",
+                                " over certain spells that you can cast them",
+                                " at will. Choose a 1st-level wizard spell",
+                                " and a 2nd-level wizard spell that are in",
+                                " your spellbook. You can cast those spells",
+                                " at their lowest level without expending a",
+                                " spell slot when you have them prepared. If",
+                                " you want to cast either spell at a higher",
+                                " level, you must expend a spell slot as",
+                                " normal.\n",
+
+                                "By spending 8 hours in study, you can",
+                                " exchange one or both of the spells you chose",
+                                " for different spells of the same levels."
+                                ]
+            },
+
+            {
+                "feature_name":"signature-spells", "required_lvl":20,
+                "feature_desc":[
+                                "When you reach 20th level, you gain mastery",
+                                " over two powerful spells and can cast them",
+                                " with little effort. Choose two 3rd-level",
+                                " wizard spells in your spellbook as your",
+                                " signature spells. You always have these",
+                                " spells prepared, they don't count against",
+                                " the number of spells you have prepared, and",
+                                " you can cast each of them once at 3rd level",
+                                " without expending a spell slot. When you do",
+                                " so, you can't do so again until you finish",
+                                " a short or long rest.\n",
+
+                                "If you want to cast either spell at a higher",
+                                " level, you must expend a spell slot as",
+                                " normal."
+                                ]
+            }
+        ],
+
+        "spellcasting":{
+            "cantrips_known":[3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+            "spells_known":[6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44],
+            "spell_slots":[[2], [3], [4, 2], [4, 3], [4, 3, 2], [4, 3, 3], [4, 3, 3, 1], [4, 3, 3, 2], [4, 3, 3, 3, 1], [4, 3, 3, 3, 2], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 2, 1, 1, 1, 1], [4, 3, 3, 3, 3, 1, 1, 1, 1], [4, 3, 3, 3, 3, 2, 1, 1, 1], [4, 3, 3, 3, 3, 2, 2, 1, 1]]
+        }
+    }
+]

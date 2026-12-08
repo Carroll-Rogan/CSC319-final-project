@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Builder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="The Dungeons and Dragons logo"
+            class="logo-img">
+        <h1>D&D Character Tool</h1>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>Instructions</h2>
+            <p>To use the character builder, fill out the form below. 
+                Once the form is completed, your character sheet will be generated.
+            </p>
+        </section>
+    </main>
+    <main class="form-container">
+        <form id="character-form">
+            <div class="stats">
+                <div class="stat" id="str"> 
+                    <label for="strength">STR</label>
+                    <input id="strength" 
+                            name="strength"
+                            type="number"
+                            value="10"
+                            min="1"
+                            max="20"
+                            required>
+                </div>
+
+                <div class="stat" id="dex"> 
+                    <label for="dexterity">DEX</label>
+                    <input id="dexterity" 
+                            name="dexterity"
+                            type="number"
+                            value="10"
+                            min="1"
+                            max="20"
+                            required>
+                </div>
+                
+                <div class="stat" id="con"> 
+                    <label for="constitution">CON</label>
+                    <input id="constitution" 
+                            name="constitution"
+                            type="number"
+                            value="10"
+                            min="1"
+                            max="20"
+                            required>
+                </div> 
+                
+                <div class="stat" id="int"> 
+                    <label for="intelligence">INT</label>
+                    <input id="intelligence" 
+                            name="intelligence"
+                            type="number"
+                            value="10"
+                            min="1"
+                            max="20"
+                            required>
+                </div>    
+                
+                <div class="stat" id="wis"> 
+                    <label for="wisdom">WIS</label>
+                    <input id="wisdom" 
+                            name="wisdom"
+                            type="number"
+                            value="10"
+                            min="1"
+                            max="20"
+                            required>
+                </div>
+                
+
+                <div class="stat" id="cha"> 
+                    <label for="charisma">CHA</label>
+                    <input id="charisma" 
+                            name="dexterity"
+                            type="number"
+                            value="10"
+                            min="1"
+                            max="20"
+                            required>
+                </div>            
+            </div>
+
+            <div class="form-group">
+                <label for="level">Please Select Level</label>
+                <select name="level" id="level">
+                    <option value=1>1</option>
+                    <option value=2>2</option>
+                    <option value=3>3</option>
+                    <option value=4>4</option>
+                    <option value=5>5</option>
+                    <option value=6>6</option>
+                    <option value=7>7</option>
+                    <option value=8>8</option>
+                    <option value=9>9</option>
+                    <option value=10>10</option>
+                    <option value=11>11</option>
+                    <option value=12>12</option>
+                    <option value=13>13</option>
+                    <option value=14>14</option>
+                    <option value=15>15</option>
+                    <option value=16>16</option>
+                    <option value=17>17</option>
+                    <option value=18>18</option>
+                    <option value=19>19</option>
+                    <option value=20>20</option>
+                </select>
+            </div>
+
+            <div>
+                <h2>Select Race and Class</h2>
+            </div>
+
+
+            <div class="form-group">
+                <select name="race" id="race" required>
+                    <option value="">Select Race</option>
+                    <option value="aasimar">Aasimar</option>
+                    <option value="dragonborn">Dragonborn</option>
+                    <option value="dwarf">Dwarf</option>
+                    <option value="elf">Elf</option>
+                    <option value="gnome">Gnome</option>
+                    <option value="half-elf">Half-Elf</option>
+                    <option value="half-orc">Half-Orc</option>
+                    <option value="halfling">Halfling</option>
+                    <option value="human">Human</option>
+                    <option value="tiefling">Tiefling</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select name="class" id="char-class" required>
+                    <option value="">Select Class</option>
+                    <option value="artificer">Artificer</option>
+                    <option value="barbarian">Barbarian</option>
+                    <option value="bard">Bard</option>
+                    <option value="cleric">Cleric</option>
+                    <option value="druid">Druid</option>
+                    <option value="fighter">Fighter</option>
+                    <option value="monk">Monk</option>
+                    <option value="paladin">Paladin</option>
+                    <option value="ranger">Ranger</option>
+                    <option value="rogue">Rogue</option>
+                    <option value="sorcerer">Sorcerer</option>
+                    <option value="warlock">Warlock</option>
+                    <option value="wizard">Wizard</option>
+                </select>
+            </div>
+
+            <div id="class-details" class="form-group"></div>
+
+            <div id="fillable-space"></div>
+
+            <div class="form-group">
+                <h2>Select Features from Background</h2>
+            </div>       
+
+            <div class="form-group">
+                <select class="skill-prof" name="bg-prof1" id="bg-prof1" required>
+                    <option value="">Select Proficiency</option>
+                    <option value="acrobatics">Acrobatics</option>
+                    <option value="animal-handling">Animal Handling</option>
+                    <option value="arcana">Arcana</option>
+                    <option value="athletics">Athletics</option>
+                    <option value="deception">Deception</option>
+                    <option value="history">History</option>
+                    <option value="insight">Insight</option>
+                    <option value="intimidation">Intimidation</option>
+                    <option value="investigation">Investigation</option>
+                    <option value="medicine">Medicine</option>
+                    <option value="nature">Nature</option>
+                    <option value="perception">Perception</option>
+                    <option value="performance">Performance</option>
+                    <option value="persuasion">Persuasion</option>
+                    <option value="religion">Religion</option>
+                    <option value="sleight-of-hand">Sleight of Hand</option>
+                    <option value="stealth">Stealth</option>
+                    <option value="survival">Survival</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select class="skill-prof" name="bg-prof2" id="bg-prof2" required>
+                    <option value="">Select Proficiency 2</option>
+                    <option value="acrobatics">Acrobatics</option>
+                    <option value="animal-handling">Animal Handling</option>
+                    <option value="arcana">Arcana</option>
+                    <option value="athletics">Athletics</option>
+                    <option value="deception">Deception</option>
+                    <option value="history">History</option>
+                    <option value="insight">Insight</option>
+                    <option value="intimidation">Intimidation</option>
+                    <option value="investigation">Investigation</option>
+                    <option value="medicine">Medicine</option>
+                    <option value="nature">Nature</option>
+                    <option value="perception">Perception</option>
+                    <option value="performance">Performance</option>
+                    <option value="persuasion">Persuasion</option>
+                    <option value="religion">Religion</option>
+                    <option value="sleight-of-hand">Sleight of Hand</option>
+                    <option value="stealth">Stealth</option>
+                    <option value="survival">Survival</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select class="language" name="bg-feature1" id="bg-feature1" required>
+                    <option value="">Select Language</option>
+                    <option value="dwarvish">Dwarvish</option>
+                    <option value="elvish">Elvish</option>
+                    <option value="giant">Giant</option>
+                    <option value="gnomish">Gnomish</option>
+                    <option value="goblin">Goblin</option>
+                    <option value="halfling">Halfling</option>
+                    <option value="orc">Orc</option>
+                    <option value="abyssal">Abyssal</option>
+                    <option value="celestial">Celestial</option>
+                    <option value="draconic">Draconic</option>
+                    <option value="deep-speech">Deep Speech</option>
+                    <option value="infernal">Infernal</option>
+                    <option value="primordial">Primordial</option>
+                    <option value="sylvan">Sylvan</option>
+                    <option value="undercommon">Undercommon</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select class="tool-prof" name="bg-feature2" id="bg-feature2" required>
+                    <option value="">Select Tool Proficiency</option>
+                    <option value="alchemists-supplies">Alchemist's Supplies</option>
+                    <option value="brewers-supplies">Brewer's Supplies</option>
+                    <option value="calligraphers-supplies">Calligrapher's Supplies</option>
+                    <option value="carpenters-tools">Carpenter's Tools</option>
+                    <option value="cartographers-tools">Cartographer's Tools</option>
+                    <option value="cooks-utensils">Cook's Utensils</option>
+                    <option value="glassblowers-tools">Glassblower's Tools</option>
+                    <option value="jewlers-tools">Jewler's Tools</option>
+                    <option value="leatherworkers-tools">Leatherworker's Tools</option>
+                    <option value="masons-tools">Mason's Tools</option>
+                    <option value="painters-supplies">Painter's Supplies</option>
+                    <option value="potters-tools">Potter's Tools</option>
+                    <option value="smiths-tools">Smith's Tools</option>
+                    <option value="tinkers-tools">Tinker's Tools</option>
+                    <option value="weavers-tools">Weaver's Tools</option>
+                    <option value="woodcarvers-tools">Woodcarver's Tools</option>
+                    <option value="dice-set">Dice Set</option>
+                    <option value="dragonchess-set">Dragonchess Set</option>
+                    <option value="playing-card-set">Playing Card Set</option>
+                    <option value="three-dragon-ante-set">Three Dragon Ante Set</option>
+                    <option value="bagpipes">Bagpipes</option>
+                    <option value="drum">Drum</option>
+                    <option value="dulcimer">Dulcimer</option>
+                    <option value="flute">Flute</option>
+                    <option value="lute">Lute</option>
+                    <option value="lyre">Lyre</option>
+                    <option value="horn">Horn</option>
+                    <option value="pan-flute">Pan Flute</option>
+                    <option value="shawm">Shawm</option>
+                    <option value="viol">Viol</option>
+                    <option value="disguise-kit">Disguise Kit</option>
+                    <option value="forgery-kit">Forgery Kit</option>
+                    <option value="herbalism-kit">Herbalism Kit</option>
+                    <option value="navigators-tools">Navigator's Tools</option>
+                    <option value="poisoners-kit">Poisoner's Kit</option>
+                    <option value="thieves-tools">Thieves' Tools</option>
+                </select>
+            </div>
+            
+            <div class="submission">
+                <button type="button" id="submitBtn">SUBMIT</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
